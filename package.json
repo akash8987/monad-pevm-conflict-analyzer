@@ -1,0 +1,10 @@
+{
+  "name": "monad-pevm-conflict-analyzer",
+  "version": "1.0.0",
+  "description": "State dependency tracking and OCC collision profiling harness for Monad parallel layers",
+  "main": "analyzeExecutionConflicts.js",
+  "dependencies": {
+    "crypto": "^1.0.1",
+    "dotenv": "^16.4.5"
+  }
+}
